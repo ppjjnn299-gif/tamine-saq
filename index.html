@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة التحكم</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <!-- الشريط الجانبي -->
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <div class="brand__logo">DB</div>
+        <div class="brand__info">
+          <h1 class="brand__title">لوحة التحكم</h1>
+          <p class="brand__subtitle">إدارة الموقع</p>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav">
+        <button class="nav__item nav__item--active" data-target="page-dashboard">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">الرئيسية</span>
+        </button>
+
+        <button class="nav__item" data-target="page-page1">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">زر 1</span>
+        </button>
+
+        <button class="nav__item" data-target="page-page2">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">زر 2</span>
+        </button>
+
+        <button class="nav__item" data-target="page-page3">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">زر 3</span>
+        </button>
+
+        <button class="nav__item" data-target="page-page4">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">زر 4</span>
+        </button>
+
+        <button class="nav__item" data-target="page-page5">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">زر 5</span>
+        </button>
+
+        <button class="nav__item" data-target="page-page6">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">زر 6</span>
+        </button>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="sidebar__settings" data-target="page-settings">
+          <span class="nav__icon">
+            <span class="icon-circle"></span>
+          </span>
+          <span class="nav__label">الإعدادات</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main">
+      <!-- الهيدر العلوي -->
+      <header class="topbar">
+        <div class="topbar__left">
+          <button class="topbar__menu" id="toggleSidebar" aria-label="القائمة">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="topbar__titles">
+            <h2 class="topbar__title">مرحباً بك</h2>
+            <p class="topbar__subtitle">لوحة تحكم عامة لربط أزرار صفحات موقعك</p>
+          </div>
+        </div>
+
+        <div class="topbar__right">
+          <div class="topbar__search">
+            <input type="search" placeholder="بحث ..." />
+          </div>
+          <div class="topbar__user">
+            <div class="user__avatar" aria-hidden="true">U</div>
+            <div class="user__info">
+              <span class="user__name">اسم المستخدم</span>
+              <span class="user__role">مدير</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- الصفحات / المساحات الفارغة للربط -->
+      <section class="pages">
+        <!-- الرئيسية -->
+        <section id="page-dashboard" class="page page--active">
+          <div class="page__header">
+            <h3>نظرة عامة</h3>
+            <p>صمم هذه اللوحة كما تريد، الأزرار باليسار يمكنك ربطها بأي صفحة في موقعك.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card card--stat">
+              <div class="card__body">
+                <h4 class="card__title">Placeholder 1</h4>
+                <p class="card__value">—</p>
+                <p class="card__hint">منطقة إحصائية يمكنك تخصيصها لاحقاً.</p>
+              </div>
+            </article>
+
+            <article class="card card--stat">
+              <div class="card__body">
+                <h4 class="card__title">Placeholder 2</h4>
+                <p class="card__value">—</p>
+                <p class="card__hint">أضف أي مكون مثل عدد الزوار أو الطلبات.</p>
+              </div>
+            </article>
+
+            <article class="card card--stat">
+              <div class="card__body">
+                <h4 class="card__title">Placeholder 3</h4>
+                <p class="card__value">—</p>
+                <p class="card__hint">يمكنك وضع رسم بياني أو ملخص سريع هنا.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="grid grid--2 grid--stack">
+            <article class="card card--placeholder">
+              <div class="card__header">
+                <h4>منطقة عرض رئيسية</h4>
+              </div>
+              <div class="card__body card__body--image">
+                <div class="img-placeholder">
+                  <span>Placeholder Image / Chart</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card--list">
+              <div class="card__header">
+                <h4>ملاحظات / أحداث سريعة</h4>
+              </div>
+              <div class="card__body">
+                <ul class="list">
+                  <li class="list__item">هذا مجرد مثال لمكان إضافة آخر التحديثات.</li>
+                  <li class="list__item">قم بربط الأزرار في الشريط الجانبي بصفحات موقعك.</li>
+                  <li class="list__item">التصميم متجاوب ويعمل على الهاتف والكمبيوتر.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- صفحة زر 1 -->
+        <section id="page-page1" class="page">
+          <div class="page__header">
+            <h3>صفحة زر 1</h3>
+            <p>منطقة فارغة جاهزة لربطها بصفحة من موقعك.</p>
+          </div>
+          <div class="card card--empty">
+            <div class="card__body">
+              <p>ضع هنا محتوى الصفحة التي تريدها، أو اربط هذا الزر بملف HTML خارجي عبر JavaScript.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- صفحة زر 2 -->
+        <section id="page-page2" class="page">
+          <div class="page__header">
+            <h3>صفحة زر 2</h3>
+            <p>جاهزة لعرض محتوى أو نموذج أو جدول.</p>
+          </div>
+          <div class="card card--empty">
+            <div class="card__body">
+              <p>Placeholder – يمكنك تعديل النص والتصميم حسب احتياجك.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- صفحة زر 3 -->
+        <section id="page-page3" class="page">
+          <div class="page__header">
+            <h3>صفحة زر 3</h3>
+            <p>مساحة فارغة لتخصيصها لاحقاً.</p>
+          </div>
+          <div class="card card--empty">
+            <div class="card__body">
+              <p>استخدم هذه الصفحة لأي قسم إضافي في مشروعك.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- صفحة زر 4 -->
+        <section id="page-page4" class="page">
+          <div class="page__header">
+            <h3>صفحة زر 4</h3>
+            <p>صفحة أخرى جاهزة للربط أو التخصيص.</p>
+          </div>
+          <div class="card card--empty">
+            <div class="card__body">
+              <p>يمكنك دمج جداول أو قوائم أو أي مكون UI هنا.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- صفحة زر 5 -->
+        <section id="page-page5" class="page">
+          <div class="page__header">
+            <h3>صفحة زر 5</h3>
+            <p>منطقة عمل إضافية.</p>
+          </div>
+          <div class="card card--empty">
+            <div class="card__body">
+              <p>Placeholder – عدّل هذا النص بما يتناسب مع مشروعك.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- صفحة زر 6 -->
+        <section id="page-page6" class="page">
+          <div class="page__header">
+            <h3>صفحة زر 6</h3>
+            <p>استخدمها لقسم جديد أو صفحة إعدادات فرعية.</p>
+          </div>
+          <div class="card card--empty">
+            <div class="card__body">
+              <p>فارغة حالياً – فقط تصميم عام لتسهيل التخصيص.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- الإعدادات -->
+        <section id="page-settings" class="page">
+          <div class="page__header">
+            <h3>الإعدادات</h3>
+            <p>مثال بسيط لإعدادات عامة للوحة.</p>
+          </div>
+
+          <div class="grid grid--2 grid--stack">
+            <form class="card card--form" onsubmit="return false;">
+              <div class="card__header">
+                <h4>إعدادات عامة</h4>
+              </div>
+              <div class="card__body form">
+                <label class="form__field">
+                  <span class="form__label">اسم الموقع</span>
+                  <input type="text" placeholder="أدخل اسم موقعك" />
+                </label>
+                <label class="form__field">
+                  <span class="form__label">العنوان المختصر</span>
+                  <input type="text" placeholder="مثلاً: لوحة تحكم الإدارة" />
+                </label>
+                <label class="form__field">
+                  <span class="form__label">اللغة الافتراضية</span>
+                  <select>
+                    <option>العربية</option>
+                    <option>English</option>
+                  </select>
+                </label>
+                <div class="form__actions">
+                  <button class="btn btn--primary" type="submit">حفظ</button>
+                  <button class="btn btn--ghost" type="reset">إلغاء</button>
+                </div>
+              </div>
+            </form>
+
+            <article class="card card--note">
+              <div class="card__header">
+                <h4>ملاحظة للمطور</h4>
+              </div>
+              <div class="card__body">
+                <p>يمكنك ربط أزرار الشريط الجانبي بصفحات حقيقية في موقعك عبر تعديل ملف <code>script.js</code> واستبدال محتوى الصفحات الوهمية بعمليات توجيه <code>window.location.href</code> أو بجلب محتوى ديناميكي.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
